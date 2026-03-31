@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edu Result BD</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script src="https://kit.fontawesome.com/4c3b1f73a2.js" crossorigin="anonymous"></script>
+
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="">
+  <!-- Navbar -->
+  <div class="glass p-4 rounded-xl flex flex-col md:flex-row justify-between items-center gap-3 shadow">
+    <h1 class="text-xl font-bold flex items-center gap-2">
+      <i class="fa-solid fa-graduation-cap"></i> Edu Result BD
+    </h1>
+
+    <input id="search" type="text" placeholder="Search Result..."
+      class="px-4 py-2 rounded-lg w-full md:w-1/3 border outline-none focus:ring-2 focus:ring-blue-400">
+  </div>
+
+
+  <section class="grid grid-cols-1 md:grid-cols-4 min-h-screen gap-4 p-4">
+
+    <section class="col-span-1 h-[800px] w-full bg-[#dbeafe] p-4 rounded-xl shadow">
+      <div class="w-full space-y-4">
+
+        <!-- Profile Card -->
+        <div class="bg-sky-100 rounded-xl shadow overflow-hidden">
+
+          <!-- Cover -->
+          <div class="h-40 bg-gradient-to-r from-blue-700 ">
+            <img src="./11 education boards of Bangladesh.png" class="w-full h-full opacity-100">
+          </div>
+
+          <!-- Profile Image -->
+          <div class="flex justify-center z-10 -mt-15">
+            <img src="./education-logo-open-book-vector-36065044.avif" class="w-30 3-20 rounded-full border-4 border-white shadow">
+          </div>
+
+          <!-- Info -->
+          <div class="text-center p-4">
+            <h2 class="text-xl font-bold"> Education BD</h2>
+            <p class="text-gray-600 text-sm">
+              All education boards and result services of Bangladesh on one platform
+            </p>
+            <p class="text-gray-500 text-sm">
+              Bangladesh | Online Education Services
+            </p>
+
+            <div class="flex items-center justify-center gap-2 mt-3 text-sm">
+              <i class="fa-solid fa-building text-gray-500"></i>
+              <span class="font-semibold">
+                Education Information and Results Center
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Promotion Card -->
+        <div class="bg-sky-100 rounded-xl shadow p-4">
+          <p class="text-gray-600 text-sm">
+            Make your Educational life easier with regular updates and important notices.
+          </p>
+
+          <div class="flex items-center gap-2 mt-3 font-semibold">
+            <div class="w-4 h-4 bg-yellow-500 rounded-sm"></div>
+            <span>See new features (free)</span>
+          </div>
+        </div>
+
+        <!-- Connections -->
+        <div class="bg-sky-100 rounded-xl shadow p-4 text-sm">
+          <div class="flex justify-between">
+            <span>Services</span>
+            <span class="text-blue-600 font-bold">10</span>
+          </div>
+          <p class="text-gray-500">Education Boards</p>
+
+          <div class="flex justify-between mt-2">
+            <span>New update</span>
+            <span class="text-blue-600 font-bold">1+</span>
+          </div>
+        </div>
+
+        <!-- Menu -->
+        <div class="bg-sky-100 rounded-xl shadow p-4 space-y-3 text-sm">
+
+          <div class="flex items-center hover:text-[#757578] gap-3">
+            <i class="fa-solid fa-bookmark"></i>
+            <span><a href="#">Saved items</a></span>
+          </div>
+
+          <div class="flex items-center hover:text-[#757578] gap-3">
+            <i class="fa-solid fa-user-group"></i>
+            <span><a href="#">Groups</a></span>
+          </div>
+
+          <div class="flex items-center hover:text-[#757578] gap-3">
+            <i class="fa-solid fa-newspaper"></i>
+            <span><a href="#">Newsletters</a></span>
+          </div>
+
+          <div class="flex hover:text-[#757578] items-center gap-3">
+            <i class="fa-solid fa-calendar"></i>
+            <span><a href="#">Events</a></span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="col-span-3 bg-[#dbeafe] p-4 rounded-xl shadow">
+
+      <!-- Notice -->
+      <div class="glass p-2 overflow-hidden rounded-lg">
+        <div class="notice whitespace-nowrap">
+          📢 Admission Notice coming Soon | 📢The website may naturally slow down for some time after the results are published....
+        </div>
+      </div>
+
+      <!-- Cards -->
+      <div id="cards" class="grid md:grid-cols-3 gap-6 mt-6"></div>
+    </section>
+
+  </section>
+  <footer>
+    <div class="bg-slate-100 h-60">
+      <h1>Edu Result BD</h1>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>

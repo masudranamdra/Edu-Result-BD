@@ -1,0 +1,24 @@
+  body {
+    background: linear-gradient(135deg, #dbeafe, #f8fafc);
+    align-items: center;
+    justify-content: center;
+  }
+
+  .glass {
+    backdrop-filter: blur(12px);
+    background: rgba(255,255,255,0.6);
+    border: 1px solid rgba(255,255,255,0.3);
+  }
+
+  .card:hover {
+    transform: translateY(-8px) scale(1.02);
+  }
+
+  .notice {
+    animation: slide 12s linear infinite;
+  }
+
+  @keyframes slide {
+    0% {transform: translateX(100%)}
+    100% {transform: translateX(-100%)}
+  }

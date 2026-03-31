@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://kit.fontawesome.com/4c3b1f73a2.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body class="grid grid-cols-3">
+    <div class="glass card p-4 rounded-xl shadow transition duration-300">
+
+        <img src="./11 education boards of Bangladesh.png" class="w-full h-40 rounded-md mx-auto mb-3">
+
+        <h2 class="text-center font-bold text-lg mb-2 text-[#4f5c5e]">${item.title}</h2>
+
+        <p class="text-sm text-[#999ea0] text-center">
+            Easily view education-related information and results
+        </p>
+
+        <p class="text-[#5f6569] mb-2">{item.text}</p>
+        <div class="flex gap-2">
+            <button onclick="goPage('${item.resultlink}')"
+                class="flex-1 bg-blue-500 text-white py-2 rounded-lg hover:bg-blue-600 transition">
+                Result
+            </button>
+
+            <button onclick="goPage('${item.Visit}')" class="flex-1 border text-[#3b4446] py-2 rounded-lg hover:bg-gray-100">
+                <i class="fa-solid fa-globe"></i>Visit
+            </button>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
